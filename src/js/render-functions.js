@@ -19,6 +19,7 @@ export const clearGallery = () => {
 };
 
 export const createGallery = images => {
+  if (!galleryContainer) return;
   const markup = images
     .map(
       ({
