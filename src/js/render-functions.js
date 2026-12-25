@@ -6,12 +6,15 @@ const loader = document.querySelector('.loader');
 const lightbox = new GLightbox({ selector: '.gallery-link', loop: true });
 
 export const showLoader = () => {
+  if (!loader) return;
   loader.classList.remove('is-hidden');
 };
 export const hideLoader = () => {
+  if (!loader) return;
   loader.classList.add('is-hidden');
 };
 export const clearGallery = () => {
+  if (!galleryContainer) return;
   galleryContainer.innerHTML = '';
 };
 
