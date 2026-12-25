@@ -3,7 +3,7 @@ import 'glightbox/dist/css/glightbox.min.css';
 
 const galleryContainer = document.querySelector('.gallery');
 const loader = document.querySelector('.loader');
-const lightbox = new GLightbox({ selector: '.gallery-link' });
+const lightbox = new GLightbox({ selector: '.gallery-link', loop: true });
 
 export const showLoader = () => {
   loader.classList.remove('is-hidden');
