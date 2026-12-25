@@ -13,7 +13,7 @@ const form = document.querySelector('.form');
 form.addEventListener('submit', event => {
   event.preventDefault();
   const query = event.currentTarget.elements['search-text'].value.trim();
-  clearGallery();
+
   if (query === '') {
     iziToast.warning({
       message: 'Please enter a search query!',
@@ -21,6 +21,7 @@ form.addEventListener('submit', event => {
     });
     return;
   }
+  clearGallery();
   showLoader();
 
   getImagesByQuery(query)
